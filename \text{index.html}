@@ -1,0 +1,165 @@
+    <!-- YOI Visual Studio: Landing Page Estratégica con Neuromarketing -->
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>YOI Visual Studio | Diseño con Neuro-Estrategia</title>
+        <!-- Carga de Tailwind CSS para un diseño moderno y responsivo -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <style>
+            /* Configuración de color para un look profesional (Indigo/Cian) */
+            :root {
+                --color-primary: #3b82f6; /* Blue-500 for main actions */
+                --color-secondary: #06b6d4; /* Cyan-500 for accents */
+                --color-dark: #1f2937; /* Gray-800 for background */
+                --color-light: #f3f4f6; /* Gray-100 for sections */
+            }
+            body {
+                font-family: 'Inter', sans-serif;
+                background-color: var(--color-light);
+            }
+            /* Estilo para el nombre YOI en el header */
+            .text-gradient {
+                background-image: linear-gradient(to right, #6366f1, #06b6d4);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+                color: transparent;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- Encabezado / Barra de Navegación (Fijo) -->
+        <header class="bg-white shadow-md sticky top-0 z-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+                <h1 class="text-2xl font-extrabold text-gray-900">
+                    <span class="text-gradient">YOI</span> Visual Studio
+                </h1>
+                <!-- Botón de Contacto visible en el header -->
+                <a href="#contacto" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-4 rounded-lg shadow-md transition duration-300 transform hover:scale-105">
+                    Agenda tu Asesoría 🧠
+                </a>
+            </div>
+        </header>
+
+        <!-- Sección Hero Principal (Mobile-First y Centrada) -->
+        <section class="py-16 md:py-24 bg-gray-900 text-white">
+            <div class="max-w-4xl mx-auto px-6 text-center">
+                <!-- Icono Grande y Centrado -->
+                <div class="text-6xl mb-4">
+                    🧠💡
+                </div>
+                <h2 class="text-3xl sm:text-5xl font-extrabold leading-tight mb-4">
+                    Diseño que no solo ves, <br class="hidden sm:inline"> ¡lo sientes y te compran!
+                </h2>
+                <p class="text-indigo-400 text-xl font-medium mb-8">
+                    **Activamos la mente, impulsamos tu venta.**
+                </p>
+                <p class="text-gray-300 text-lg mb-10 max-w-2xl mx-auto">
+                    Vamos más allá del "diseño bonito". En YOI, convertimos principios de **Neuromarketing** en publicidad estratégica de alto nivel para que tu negocio crezca con autoridad y sin adivinar.
+                </p>
+                <a href="#contacto" class="inline-block bg-cyan-500 hover:bg-cyan-600 text-gray-900 font-extrabold text-lg py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                    Quiero una Estrategia Visual
+                </a>
+            </div>
+        </section>
+
+        <!-- Sección de Diferenciador (La Promesa) -->
+        <section class="py-16 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-6">
+                <h3 class="text-3xl font-bold text-center mb-12 text-gray-800">
+                    ¿Por qué **YOI** no es una agencia de diseño más?
+                </h3>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <!-- Tarjeta 1: Psicología -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-indigo-500">
+                        <span class="text-4xl block mb-4">🎯</span>
+                        <p class="font-bold text-xl mb-2 text-gray-700">Enfoque Psicológico</p>
+                        <p class="text-gray-500">Aplicamos gatillos mentales (escasez, autoridad, urgencia) en cada composición visual.</p>
+                    </div>
+                    <!-- Tarjeta 2: Estrategia -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-cyan-500">
+                        <span class="text-4xl block mb-4">📈</span>
+                        <p class="font-bold text-xl mb-2 text-gray-700">Asesoría de Alto Nivel</p>
+                        <p class="text-gray-500">No solo creamos *flyers*, creamos campañas publicitarias que tienen una meta de venta clara.</p>
+                    </div>
+                    <!-- Tarjeta 3: Conversión -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-indigo-500">
+                        <span class="text-4xl block mb-4">💰</span>
+                        <p class="font-bold text-xl mb-2 text-gray-700">Diseño que Convierte</p>
+                        <p class="text-gray-500">Tu ROI (Retorno de Inversión) es nuestra métrica principal. La belleza es solo el vehículo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Servicios (Segmentación por Nichos) -->
+        <section class="py-16 md:py-20 bg-gray-900 text-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <h3 class="text-3xl font-bold text-center mb-6">
+                    Nuestros Servicios de Neuro-Diseño
+                </h3>
+                <p class="text-center text-gray-400 mb-12 max-w-3xl mx-auto">
+                    Diseñamos y asesoramos en los nichos donde el impacto visual es más sensible a la Neurociencia.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-10">
+                    <!-- Bloque 1: Identidad -->
+                    <div class="p-6 bg-gray-800 rounded-xl shadow-2xl hover:shadow-cyan-500/50 transition duration-300">
+                        <h4 class="text-2xl font-bold text-cyan-400 mb-3">Identidad Visual Persuasiva</h4>
+                        <p class="text-gray-300 mb-4">Creamos tu marca desde cero o la revitalizamos, asegurando que los colores y formas generen la emoción de **confianza y autoridad** que necesitas.</p>
+                        <ul class="space-y-2 text-gray-400">
+                            <li class="flex items-center">✨ Guía de Paleta Neuro-Efectiva</li>
+                            <li class="flex items-center">✨ Diseño de Logo con Profundidad Psicológica</li>
+                            <li class="flex items-center">✨ Tono Visual para Redes Sociales</li>
+                        </ul>
+                    </div>
+
+                    <!-- Bloque 2: Publicidad -->
+                    <div class="p-6 bg-gray-800 rounded-xl shadow-2xl hover:shadow-indigo-500/50 transition duration-300">
+                        <h4 class="text-2xl font-bold text-indigo-400 mb-3">Publicidad de Alto Impacto (Flyers & Banners)</h4>
+                        <p class="text-gray-300 mb-4">Diseño de materiales publicitarios con estructuras optimizadas para la conversión: tipografía de llamada a la acción y uso de la atención periférica.</p>
+                        <ul class="space-y-2 text-gray-400">
+                            <li class="flex items-center">✨ Diseño de *Flyers* para Campañas de Venta</li>
+                            <li class="flex items-center">✨ Banners para Web y Redes con Psicología del Precio</li>
+                            <li class="flex items-center">✨ Asesoría Post-Diseño para Máximo Alcance</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Contacto / CTA Final -->
+        <section id="contacto" class="py-16 md:py-20 bg-white">
+            <div class="max-w-2xl mx-auto px-6 text-center">
+                <div class="text-5xl mb-4">
+                    💬
+                </div>
+                <h3 class="text-3xl font-extrabold text-gray-800 mb-4">
+                    ¿Listo para que tu diseño trabaje para ti?
+                </h3>
+                <p class="text-gray-600 mb-8">
+                    Agenda hoy mismo una **sesión de asesoría estratégica** y descubre cómo el Neuromarketing puede duplicar el impacto de tu marca.
+                </p>
+
+                <!-- Formulario o Botón de Contacto (Usamos un enlace de contacto directo como placeholder) -->
+                <a href="mailto:tunegocio@yoi.studio?subject=Consulta%20Estrategia%20Visual" class="inline-block w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-lg py-3 px-12 rounded-full shadow-xl transition duration-300 transform hover:scale-105">
+                    Contactar a YOI Visual Studio
+                </a>
+                <p class="mt-4 text-sm text-gray-500">
+                    Respuesta garantizada en menos de 24 horas.
+                </p>
+            </div>
+        </section>
+
+        <!-- Pie de Página -->
+        <footer class="bg-gray-800 text-center py-6">
+            <p class="text-gray-400 text-sm">
+                © 2025 YOI Visual Studio. Diseño con Neuro-Estrategia. | Todos los derechos reservados.
+            </p>
+        </footer>
+
+    </body>
+    </html>
+    
+
